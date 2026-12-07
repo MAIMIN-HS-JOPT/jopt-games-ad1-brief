@@ -62,10 +62,13 @@
   .todo{list-style:none;padding:0;margin:0}
   .todo li{position:relative;padding:8px 0 8px 2em;border-bottom:1px solid var(--line)}
   .todo li::before{content:"";position:absolute;left:0;top:.95em;width:1.05em;height:1.05em;border:2px solid var(--blue);border-radius:4px}
-  .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-  .shot img{width:100%;display:block;border-radius:10px;background:#07182e}
-  .shot .t{font-size:12px;color:var(--muted);font-family:Inter,system-ui,sans-serif;margin:8px 0 2px;letter-spacing:.04em}
-  .shot .h{font-size:14px;font-weight:700;color:var(--navy);margin:0;line-height:1.45}
+  .shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+  .shot{background:var(--soft);border-radius:14px;overflow:hidden}
+  .shot img{width:100%;display:block;background:#07182e}
+  .shot .b{padding:12px 16px 14px}
+  .shot .t{font-size:12px;color:var(--blue);font-family:Inter,system-ui,sans-serif;margin:0 0 4px;letter-spacing:.06em}
+  .shot .h{font-size:15px;font-weight:700;color:var(--navy);margin:0 0 4px;line-height:1.45}
+  .shot .n{font-size:13px;color:var(--muted);margin:0;line-height:1.5}
   .note{background:#fffbe6;border-left:4px solid #ffe45e;border-radius:10px;padding:14px 18px;font-size:14px;color:var(--navy);margin:14px 0 0;line-height:1.6}
   footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
   a{color:var(--blue)}
@@ -157,17 +160,18 @@
     <div class="card ok"><p class="l">ライブイベントの場面</p><p class="v">ここから全てのライブイベントへ</p><p class="s">WIN のあと、ライブイベントの実写に重ねる。公式：「全ライブイベント共通のサテライトが毎日開催」「ライブイベントの出場権獲得を目指しましょう」。実写は JOPT Games CM の会場カット（自社素材）が使える</p></div>
   </div>
 
-  <h2>イメージ</h2>
-  <p class="sub">試作（v1）から抜いたコマ（横 1920×1080）。見た目の参考。流れは上の表が最新で、ハンド数の場面と「本物の大会」の文は使わない。</p>
+  <h2>コンテ</h2>
+  <p class="sub">絵は AI の画像生成（fal.ai・Seedream）で起こしたイメージ。文字はこの資料の文言をそのまま重ねている。アプリの実画面・公式ロゴ・ライブイベントの実写は本番で差し替える。</p>
   <div class="shots">
-    <div class="shot"><img src="img/01_q1.jpg" alt=""><p class="t">参考</p><p class="h">「ポーカー、」→「強くなりたくない？」の2段階</p></div>
-    <div class="shot"><img src="img/02_phones.jpg" alt=""><p class="t">参考</p><p class="h">スマホが何台も浮かぶ</p></div>
-    <div class="shot"><img src="img/03_push.jpg" alt=""><p class="t">参考</p><p class="h">1台の画面へ寄っていく</p></div>
-    <div class="shot"><img src="img/06_table4.jpg" alt=""><p class="t">参考</p><p class="h">1台が4台に割れる「最大4テーブル同時プレイ可能」（上の数字は出さない）</p></div>
-    <div class="shot"><img src="img/07_win.jpg" alt=""><p class="t">参考</p><p class="h">WIN → この後ライブイベントの実写へ</p></div>
-    <div class="shot"><img src="img/09_q2.jpg" alt=""><p class="t">参考</p><p class="h">本気で、強くなりたくない？</p></div>
-    <div class="shot"><img src="img/10_close.jpg" alt=""><p class="t">参考</p><p class="h">本気なら、JOPT Games。</p></div>
-    <div class="shot"><img src="img/11_end.jpg" alt=""><p class="t">参考</p><p class="h">ロゴ＋ストアバッジ</p></div>
+    <div class="shot"><img src="img/c01a.jpg" alt=""><div class="b"><p class="t">01 ／ 0–1s</p><p class="h">ポーカー、</p><p class="n">白い空間に大きく叩きつけ。音：ドン</p></div></div>
+    <div class="shot"><img src="img/c01b.jpg" alt=""><div class="b"><p class="t">01 ／ 1–3s</p><p class="h">強くなりたくない？</p><p class="n">1拍おいて2行目。小さく「無料ポーカーアプリ JOPT Games」（冒頭3〜5秒の必須要件）</p></div></div>
+    <div class="shot"><img src="img/c02.jpg" alt=""><div class="b"><p class="t">02 ／ 3–5s</p><p class="h">スマホが何台も → 1台へ</p><p class="n">卓の画面が映ったスマホが浮かぶ紺の空間。カメラが中央の1台に寄っていく。文字なし</p></div></div>
+    <div class="shot"><img src="img/c03.jpg" alt=""><div class="b"><p class="t">03 ／ 5–8s</p><p class="h">最大4テーブル同時プレイ可能</p><p class="n">寄った1台が4台に割れて並ぶ。短く。音：ドン＋チップ</p></div></div>
+    <div class="shot"><img src="img/c04.jpg" alt=""><div class="b"><p class="t">04 ／ 8–13s</p><p class="h">毎日トーナメント開催中</p><p class="n">情報を1〜2枚。候補で「NLH・PLO・6+」を続けてもよい</p></div></div>
+    <div class="shot"><img src="img/c05.jpg" alt=""><div class="b"><p class="t">05 ／ 13–15s</p><p class="h">WIN</p><p class="n">アプリで勝つ瞬間。金の光と紙吹雪。文字なし。本番はアプリの WIN 画面</p></div></div>
+    <div class="shot"><img src="img/c06.jpg" alt=""><div class="b"><p class="t">06 ／ 15–19s</p><p class="h">ここから全てのライブイベントへ</p><p class="n">ライブイベントの実写（JOPT Games CM の会場カット）に重ねる。音：歓声</p></div></div>
+    <div class="shot"><img src="img/c07.jpg" alt=""><div class="b"><p class="t">07 ／ 19–23s</p><p class="h">本気で、強くなりたくない？</p><p class="n">会場をぼかして暗く沈め、冒頭の問いをもう一度</p></div></div>
+    <div class="shot"><img src="img/c08.jpg" alt=""><div class="b"><p class="t">08 ／ 23–30s</p><p class="h">本気なら、JOPT Games。</p><p class="n">白に戻ってアイコン・文字ロゴ・ストアバッジ。2秒残す</p></div></div>
   </div>
 
   <h2>キャッチコピー</h2>
